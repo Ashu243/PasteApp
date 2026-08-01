@@ -9,7 +9,7 @@ const Paste = () => {
 
   useEffect(() => {
     let storedData = JSON.parse(localStorage.getItem("paste")) || [];
-    setData(storedData);
+    setData([...storedData].reverse());
     console.log(storedData);
   }, []);
 
